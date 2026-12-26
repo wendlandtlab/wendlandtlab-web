@@ -90,7 +90,7 @@ export default defineComponent({
         target="_blank"
         rel="noopener noreferrer"
         class="flex-initial w-md h-full"
-        :aria-label="`${publication.title} — read on the publisher's site`"
+        :aria-label="`${publication.title}, read on the publisher's site`"
       >
         <img class="w-full h-full" :src="publication.toc" />
       </a>

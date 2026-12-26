@@ -70,8 +70,8 @@ export default defineComponent({
         </div>
         <div class="text-gray-700 text-justify py-5 px-5">
           <p>
-            The Wendlandt Group is always looking for talented researchers —
-            regardless of background — eager to join in our endeavors.
+            The Wendlandt Group is always looking for talented researchers,
+            regardless of background, eager to join in our endeavors.
             Prospective graduate students should apply through the Chemistry
             department program. Postdoctoral candidates should contact Alison
             via email (awendlan[at]mit.edu) with their C.V., a research summary
