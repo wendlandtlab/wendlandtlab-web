@@ -99,28 +99,6 @@ group.set('hanw', {
     ],
 } as Person)
 
-group.set('sygong36', {
-    name: 'Gary Gong',
-    profile: true,
-    position: 'Graduate student',
-    email: 'sygong36',
-    bio: 'Siyuan (Gary) Gong grew up in Kunming, China. He went to high school in Buchanan, MI and enrolled in an early college program at Clarkson University in Potsdam, NY. In 2019, he began pursuing a bachelor’s degree in chemistry at the Ohio State University. He joined Professor David Nagib’s lab where he investigated protecting group-free remote desaturation via O-benzoyl hydroxylamines. After obtaining his B.S. degree in 2023, he joined the Wendlandt lab to continue his journey in the world of radical chemistry.',
-    pronouns: 'He/Him',
-    funFacts: [
-        'Despite coming from a part of China renowned for using copious amounts of mushrooms in their cuisine, Gary does not touch mushrooms at all.',
-        'Gary hopes that a Minas Tirith Trebuchet Lego set will come out someday.',
-        'Gary knew how to play the Hulusi but might have forgotten it over the years.',
-    ],
-    linkedin: 'https://www.linkedin.com/in/siyuan-gong-2503891b3/',
-    profilePic: new URL('/@/assets/people/gary/gary.jpg', import.meta.url).href,
-    profilePhotos: [
-        new URL('/@/assets/people/gary/gary-1.jpg', import.meta.url).href,
-        new URL('/@/assets/people/gary/gary-2.jpg', import.meta.url).href,
-        new URL('/@/assets/people/gary/gary-3.jpg', import.meta.url).href,
-        new URL('/@/assets/people/gary/gary-4.jpg', import.meta.url).href,
-    ],
-} as Person)
-
 group.set('karam987', {
     name: 'Kara Moulton',
     profile: true,
@@ -200,6 +178,50 @@ group.set('sunnytan', {
         new URL('/@/assets/people/sunny/sunny-1.jpg', import.meta.url).href,
         new URL('/@/assets/people/sunny/sunny-2.jpg', import.meta.url).href,
         new URL('/@/assets/people/sunny/sunny-3.jpg', import.meta.url).href,
+    ],
+} as Person)
+
+group.set('rghetiu', {
+    name: 'Robert Ghetiu',
+    profile: true,
+    position: 'Graduate student',
+    email: 'rghetiu',
+    bio: 'Robert grew up in Iași, Romania, where his passion for chemistry first took hold. In 2022, he moved to upstate New York to attend the University of Rochester, graduating with a B.S. in Chemistry in May 2026. There, he worked with Professor Alison Frontier to develop a cationic cascade, combining halo-Prins, halo-Nazarov, and Friedel–Crafts reactions, that builds fused tetracyclic compounds containing an O-heterocycle. He then investigated chirality transfer in this system, aiming to access the products enantioselectively. He also spent a summer at TU Clausthal in Germany as a DAAD RISE fellow, studying enantioselective iron catalysis with Professor René Wilhelm. In Fall 2026, Robert joined the Wendlandt lab, where he looks forward to developing enabling reactions and probing their mechanisms.',
+    pronouns: 'He/Him',
+    funFacts: [
+        'Robert speaks Romanian, English, French, and German, and is working on adding more languages to the list.',
+        'He loves opera, theatre, and film.',
+        'He’s a big fan of açaí bowls.',
+    ],
+    linkedin: 'https://www.linkedin.com/in/robert-ghetiu-93311b219/',
+    profilePic: new URL('/@/assets/people/robert/robert.jpg', import.meta.url).href,
+    profilePhotos: [
+        new URL('/@/assets/people/robert/robert-1.jpg', import.meta.url).href,
+        new URL('/@/assets/people/robert/robert-2.jpg', import.meta.url).href,
+        new URL('/@/assets/people/robert/robert-3.jpg', import.meta.url).href,
+        new URL('/@/assets/people/robert/robert-4.jpg', import.meta.url).href,
+    ],
+} as Person)
+
+group.set('matt_mcg', {
+    name: 'Matt McGraw',
+    profile: true,
+    position: 'Graduate student',
+    email: 'matt_mcg',
+    bio: 'Matt grew up in Virginia Beach, VA and attended the University of Virginia where he received a BS in chemistry with a specialization in biochemistry. While at UVA, Matt worked with Dr. W. Dean Harman to investigate the synthesis of heteropolycyclic cores via the tungsten-mediated dearomatization of methyl phenyl sulfone. In fall of 2026, he joined the Wendlandt lab to develop novel and useful chemical transformations.',
+    pronouns: 'He/Him',
+    funFacts: [
+        'Matt played bass guitar in multiple bands throughout his time at UVA',
+        'His favorite holiday is Halloween. He has dressed as a traffic cone on more than one occasion.',
+        'Matt enjoys rock climbing and hiking in his free time',
+    ],
+    linkedin: 'https://www.linkedin.com/in/matt-mcgraw-babb572a5',
+    profilePic: new URL('/@/assets/people/matt/matt.jpg', import.meta.url).href,
+    profilePhotos: [
+        new URL('/@/assets/people/matt/matt-1.jpg', import.meta.url).href,
+        new URL('/@/assets/people/matt/matt-2.jpg', import.meta.url).href,
+        new URL('/@/assets/people/matt/matt-3.jpg', import.meta.url).href,
+        new URL('/@/assets/people/matt/matt-4.jpg', import.meta.url).href,
     ],
 } as Person)
 

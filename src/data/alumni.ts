@@ -17,8 +17,14 @@ import Person from '/@/types/Person'
 
 const alumni = [
     {
+        name: 'Gary Gong',
+        linkedin: 'https://www.linkedin.com/in/siyuan-gong-2503891b3/',
+        position: 'Grad Student (2023-2026)',
+        profilePic: new URL('/@/assets/people/alumni/gary.jpg', import.meta.url).href,
+        // currentPos: ""
+    },{
         name: 'Simon Kolb',
-        linkedin: 'https://www.linkedin.com/in/simon-kolb-7b0533232/',
+        linkedin: 'https://www.linkedin.com/in/simkolb/',
         position: 'Postdoc (2025-2026)',
         profilePic: new URL('/@/assets/people/alumni/simon.jpg', import.meta.url).href,
         currentPos: "Synthesis Lead, Syngenta"
@@ -37,7 +43,7 @@ const alumni = [
     },{
         name: 'Shuo Zhang',
         linkedin: 'https://www.linkedin.com/in/shuo-zhang-4023b1222/',
-        position: 'Postdoc (2022-2026)',
+        position: 'Postdoc (2022-2025)',
         profilePic: new URL('/@/assets/people/alumni/shuo.jpg', import.meta.url).href,
         currentPos: "Associate Prof., Dalian U of Tech"
     },{
@@ -83,7 +89,7 @@ const alumni = [
         linkedin: 'https://www.linkedin.com/in/mina-yamane-5952b2348/',
         position: 'Visiting Grad Student (2025)',
         profilePic: new URL('/@/assets/people/alumni/mina.jpg', import.meta.url).href,
-        currentPos: "Asst. Prof., UTokyo"
+        currentPos: "Project Asst. Prof., UTokyo"
     },
     {
         name: 'Tae Hwang',
@@ -111,7 +117,7 @@ const alumni = [
         position: 'Postdoc (2022-2024)',
         profilePic: new URL('/@/assets/people/alumni/daniel.jpg', import.meta.url).href,
         linkedin: "https://www.linkedin.com/in/daniel-gorelik-2a89732a4/",
-        currentPos: "Process Chem Scientist, ORIC"
+        currentPos: "Process Chemist, ORIC"
     },
     {
         name: 'Lianyan Xu',
@@ -146,14 +152,14 @@ const alumni = [
         position: 'Postdoc (2022-2023)',
         profilePic: new URL('/@/assets/people/alumni/jiayi.jpg', import.meta.url).href,
         linkedin: "https://www.linkedin.com/in/jiayi-li-51018216a/",
-        currentPos: "Postdoc, Food and Drug Administration"
+        currentPos: "Technical Advisor, Oblon"
     },
     {
         name: 'Vignesh Palani',
         position: 'Postdoc (2021-2023)',
         profilePic: new URL('/@/assets/people/alumni/vignesh.jpg', import.meta.url).href,
         linkedin: "https://www.linkedin.com/in/vignesh-palani-1145b9ba/",
-        currentPos: "Professor, IISc Bangalore (India)"
+        currentPos: "Asst. Prof., IISc Bangalore (India)"
     },
     {
         name: 'Hayden Carder',
@@ -186,38 +192,38 @@ const alumni = [
     },
     {
         name: 'Jonah Barbour',
-        position: 'M.S. (2020)',
+        position: 'M.S. (2021)',
         profilePic: new URL('/@/assets/people/alumni/johanna.jpg', import.meta.url).href,
-        linkedin: "https://www.linkedin.com/in/johbrbr/",
-        currentPos: "R&D Scientist II, Form Energy"
+        linkedin: "https://www.linkedin.com/in/jonahbarbour/",
+        currentPos: "Senior Scientist, Form Energy"
     },
     {
         name: 'Carolyn Suh',
         position: 'M.S. (2020)',
         profilePic: new URL('/@/assets/people/alumni/carolyn.jpg', import.meta.url).href,
         linkedin: "https://www.linkedin.com/in/carolyn-suh/",
-        currentPos: "Senior Scientist, Kalsec Inc."
+        currentPos: "Senior Chemist, Eli Lilly"
     },
     {
         name: 'Krista Dong',
         position: 'Undergrad (2019-2020)',
         profilePic: new URL('/@/assets/people/alumni/krista.jpg', import.meta.url).href,
         linkedin: "https://www.linkedin.com/in/kristadong/",
-        currentPos: "PhD Student, Caltech"
+        currentPos: "Associate Scientist I, Avidity Biosciences"
     },
     {
         name: 'Ellie Plachinski',
         position: 'Undergrad (2019-2020)',
         profilePic: new URL('/@/assets/people/alumni/ellie.jpg', import.meta.url).href,
         linkedin: "https://www.linkedin.com/in/ellie-plachinski-8a2168149/",
-        currentPos: "PhD Student, UW Madison"
+        currentPos: "Postdoc, Doyle Group, UCLA"
     },
     {
         name: 'Kathleen Wang',
         position: 'M.S. (2020)',
         profilePic: new URL('/@/assets/people/alumni/kathleen.jpg', import.meta.url).href,
         linkedin: "https://www.linkedin.com/in/kathleenjwang/",
-        currentPos: "Consultant, N-SIDE"
+        currentPos: "Senior Business Consultant, Veeva Systems"
     },
     {
         name: 'Yong Wang',
