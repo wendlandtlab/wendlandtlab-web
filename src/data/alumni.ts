@@ -17,6 +17,12 @@ import Person from '/@/types/Person'
 
 const alumni = [
     {
+        name: 'Gary Gong',
+        linkedin: 'https://www.linkedin.com/in/siyuan-gong-2503891b3/',
+        position: 'Grad Student (2023-2026)',
+        profilePic: new URL('/@/assets/people/alumni/gary.jpg', import.meta.url).href,
+        // currentPos: ""
+    },{
         name: 'Simon Kolb',
         linkedin: 'https://www.linkedin.com/in/simon-kolb-7b0533232/',
         position: 'Postdoc (2025-2026)',
